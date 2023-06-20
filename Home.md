@@ -23,7 +23,8 @@ I opgavens anden del skal I sætte en frontend løsning op til designet - som ka
 * en post til API'et
 
 ### Diagram
-![Screenshot 2023-06-20 103534](https://github.com/Emsenparry/code-monkeys/assets/102231889/c065f7a0-d842-49aa-923f-979fbc849b07)
+![diagram](https://github.com/Emsenparry/code-monkeys/assets/109989926/c2a36724-5a7c-46b6-8bdb-0bab08729f27)
+
 
 ### Link: https://drawsql.app/teams/team-team-17/diagrams/energy-drink
 
